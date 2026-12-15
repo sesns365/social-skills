@@ -1,0 +1,234 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>我的人際圈｜社會技巧教室</title><meta name="description" content="從下課的小故事出發，認識人際圈，練習邀請、拒絕與尊重。"><style>
+:root{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;color:#1d3553;--ink:#1d3553;--blue:#295acf;--line:#dbe5ef}
+*{box-sizing:border-box}body{margin:0;background:#f8fbff;font-size:1.125rem;line-height:1.65}h1,h2,h3,p{margin:0}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;font-weight:700;touch-action:manipulation;transition:transform .18s,background .18s,box-shadow .18s}button:disabled{cursor:default}button:focus-visible,summary:focus-visible{outline:4px solid #9254da;outline-offset:3px}button:not(:disabled):active{transform:translateY(2px)}div:focus,main:focus,h1:focus{outline:none}header{border-bottom:1px solid #e3ebf5;background:#fff}.wrap{width:min(1180px,91%);margin:auto}.head,.row,.brand,.btn,.actions,.tag,.lessonbar,.group,.sectionHead{display:flex;align-items:center}.head,.sectionHead,.lessonbar,.actions{justify-content:space-between}.head{min-height:78px}.group{gap:12px}.brand{font-size:1.37rem;letter-spacing:.035em;gap:10px;font-weight:900;padding:0}.brand svg{width:55px}.btn{background:white;border:1.5px solid #d5e0ef;min-height:46px;padding:8px 18px;gap:9px;border-radius:14px;font-size:1.025rem;justify-content:center;white-space:nowrap;box-shadow:0 2px 0 #d6e1ee50}.ico{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.btn:hover{background:#edf4ff;border-color:#a5bce5}.primary{background:var(--blue);border:0;color:white;box-shadow:0 4px 0 #1640a6;padding:12px 26px;font-size:1.16rem}.primary:hover{background:#1949c1}.primary:disabled{background:#8d9ebb;box-shadow:0 3px #7687a6}
+main{padding:clamp(24px,3vw,42px) 0 36px}.hero{position:relative;overflow:hidden;background:linear-gradient(108deg,#e2f4ff 0%,#ccecff 53%,#abddfb 100%);border-radius:32px;isolation:isolate}.scene{width:56%;position:absolute;right:0;bottom:-1px;z-index:-1;max-height:100%;overflow:visible}.copy{padding:clamp(32px,4vw,60px) 0 clamp(36px,4vw,60px) 5.4%;width:54%}.tag{font-size:1rem;display:inline-flex;font-weight:800;border-radius:40px;background:#fff;color:#305f9a;gap:7px;padding:4px 16px}.tag .ico{width:1.1em}.hero h1{font-size:clamp(3.35rem,5.55vw,5.05rem);letter-spacing:.044em;font-weight:1000;line-height:1.23;margin:14px 0 17px;color:#142f53;-webkit-text-stroke:1px}.hero h1 span{position:relative;display:inline-block}.hero h1 span:after{content:"";position:absolute;z-index:-1;left:-1%;right:-1%;bottom:0;height:.22em;border-radius:57% 43% 50% 37%;background:#ffda57;transform:rotate(-2deg)}.copy p{font-size:clamp(1.1rem,1.65vw,1.45rem);font-weight:600;color:#314f6a;letter-spacing:.025em}.copy .primary{margin-top:30px;border-radius:17px;padding:13px 32px;font-size:1.28rem}.sectionHead{margin:30px 0 17px}.sectionHead h2{font-size:1.55rem;display:flex;align-items:center;gap:11px}.sectionHead h2:before{content:"";background:#fac553;border-radius:4px;width:7px;height:1.1em;transform:rotate(6deg)}.progress{display:flex;align-items:center;gap:12px;color:#4e6785;font-size:1rem;font-weight:700}.track{height:9px;border-radius:20px;width:126px;background:#e1eaf6;overflow:hidden}.track i{display:block;background:#4974de;height:100%;border-radius:inherit}.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:17px}.tile{position:relative;border-radius:22px;display:flex;align-items:center;flex-direction:column;padding:21px 6px 22px;gap:10px;border:1.5px solid var(--edge);background:var(--color);box-shadow:0 4px var(--edge);font-size:clamp(1.05rem,1.58vw,1.32rem);letter-spacing:.01em}.mini{width:74px;height:74px;display:block}.tile:hover,.choice:not(:disabled):hover,.flip:hover{transform:translateY(-3px);box-shadow:0 6px 0 var(--edge,#cadcf5)}.done{position:absolute;right:12px;top:12px;background:#177857;color:white;padding:4px;border-radius:50%;display:flex;font-size:.8rem}.foot{display:flex;justify-content:center;gap:22px;margin-top:34px}.quiet{color:#4e6482;display:flex;align-items:center;gap:6px;font-size:1rem;padding:8px}.quiet:hover{text-decoration:underline}
+.lesson{max-width:1000px;margin:auto}.lessonbar{margin-bottom:20px;gap:12px}.lessonbar .mini{width:52px;height:52px}.lessonbar h1{font-size:clamp(1.45rem,3vw,2rem)}.board{border:1px solid var(--line);box-shadow:0 6px 24px #25497209;border-radius:25px;background:white;overflow:hidden}.sheet{padding:clamp(22px,3.6vw,48px)}.prompt{background:var(--color);padding:26px clamp(22px,3.6vw,48px);border-bottom:1px solid var(--edge)}.prompt strong{font-size:1rem;color:#435c75;display:block;margin-bottom:8px}.prompt h2,.lead{font-size:clamp(1.38rem,2.25vw,1.95rem);line-height:1.6;text-wrap:pretty}.lead{font-weight:800}.choices,.flips,.list{display:grid;gap:16px;margin-top:22px}.choices{grid-template-columns:repeat(2,1fr)}.choice,.flip,.line{border:2px solid var(--line);border-radius:17px;background:white;padding:20px;font-size:1.32rem;text-align:left}.choice{display:flex;gap:14px;align-items:center}.choice:hover{border-color:#a6bde6}.letter{border-radius:11px;background:#eaf1ff;display:grid;place-items:center;flex:none;min-width:38px;height:38px;color:#315898;font-size:1.12rem}.right,.choice.right:hover{background:#edf9f1;border-color:#399e79}.right .letter{background:#167758;color:white}.wrong,.choice.wrong:hover{background:#fff4e9;border-color:#e9a360}.wrong .letter{background:#ac5615;color:white}.note{background:#eff5ff;border-radius:15px;margin-top:22px;padding:16px 22px;font-size:1.2rem}.note b{color:#2353a2}.good{background:#e9f8ef}.good b{color:#146444}.again{background:#fff4e5}.again b{color:#8c4b0d}.actions{margin-top:24px;gap:10px;flex-wrap:wrap}.actions .group{flex-wrap:wrap}.actions .btn{min-height:50px}.flips{grid-template-columns:repeat(3,1fr)}.flip{background:var(--color);border-color:var(--edge);text-align:center;font-size:1.45rem;min-height:120px}.flip span{display:block;font-size:1.1rem;font-weight:500;margin-top:6px}.flip[aria-expanded=true]{background:#fff;border-color:#719bdc}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tabs button[aria-pressed=true]{color:white;background:var(--blue);border-color:var(--blue)}.line{font-size:1.16rem}.line p{margin-top:12px}.line b{color:#2553a0}summary{cursor:pointer;font-weight:700}dialog{color:var(--ink);width:min(590px,92vw);padding:26px;border:0;border-radius:22px;max-height:88dvh}dialog::backdrop{background:#142f5377}dialog p{margin:14px 0}.hint{font-size:1.1rem;color:#4a627f}.sr:empty{display:none}.sr{text-align:center;background:#fff5cb;padding:8px}#menu[hidden],.hide{display:none}
+@media(max-width:940px){.tiles{gap:11px}.copy{padding-left:4%}.scene{width:55%}.hero h1{font-size:5.8vw}.copy p{font-size:1.06rem}.mini{width:60px;height:60px}.tile{padding:15px 5px}.btn{padding:9px 14px}.group{gap:8px}.head{min-height:68px}.brand{font-size:1.15rem}.brand svg{width:44px}}
+@media(max-width:740px){.wrap{width:92%}.head{min-height:62px}.head .btn{padding:8px 10px;font-size:.94rem;gap:5px;min-height:42px}.brand{gap:6px;font-size:1.05rem}.brand svg{width:38px}main{padding-top:18px}.hero{border-radius:23px}.copy{width:100%;padding:23px 10px 0;text-align:center}.hero h1{font-size:clamp(2.6rem,11vw,3.4rem);margin:8px 0 12px}.copy p{font-size:1.04rem}.copy .primary{margin:17px auto 8px;font-size:1.1rem;padding:10px 25px}.scene{display:block;position:relative;margin:-8px auto -1px;width:min(98%,390px)}.tag{font-size:.9rem}.sectionHead{margin:20px 0 12px}.sectionHead h2{font-size:1.25rem}.track{width:62px;height:7px}.progress{gap:7px;font-size:.94rem}.tiles{grid-template-columns:1fr 1fr;gap:14px}.tile{border-radius:17px;font-size:1.05rem;gap:6px}.tile:last-child{grid-column:1/-1;flex-direction:row;justify-content:center;gap:15px}.mini{width:53px;height:53px}.tiles .done{top:6px;right:6px}.lessonbar .mini{width:38px;height:38px}.lessonbar .progress .track{display:none}.lessonbar h1{font-size:1.3rem}.lessonbar{margin-bottom:12px}.sheet,.prompt{padding:18px}.choices,.flips{grid-template-columns:1fr;gap:12px;margin-top:14px}.flip{min-height:68px;padding:12px;font-size:1.22rem}.choice,.line{font-size:1.13rem;padding:12px}.note,.hint{font-size:1.05rem}.tabs .btn,.actions .btn{font-size:1rem;padding:9px 12px}.actions{margin-top:16px}.foot{margin-top:18px}.lessonbar .group{gap:6px}.board{border-radius:19px}.note{padding:14px;margin-top:14px}}
+@media(max-width:510px){.head #full span,.head #menu span{display:none}.head #menu,.head #full{width:42px}.head .group{gap:5px}.brand{font-size:1rem}.head .ico{width:21px}.prompt h2,.lead{font-size:1.28rem}.actions .group{display:contents}.actions .btn{flex-grow:1}.foot{gap:12px}}
+@media(max-width:365px){.brand svg{width:29px}.head .btn{padding:6px}.head #full,.head #menu{width:36px}.head .brand{font-size:.94rem}.copy p{font-size:.96rem}.track{display:none}}
+@media(min-width:741px) and (max-height:900px){
+.head{min-height:66px}main{padding-top:22px}.lessonbar{margin-bottom:12px}.lessonbar .mini{width:44px;height:44px}
+.prompt,.sheet{padding:20px 32px}.tabs,.choices,.flips,.list,.note,.actions{margin-top:15px}.flip{padding:14px;min-height:110px}.line,.choice{padding:14px 18px}.note{padding:12px 18px}.foot{margin-top:18px}
+}
+@media(min-width:741px) and (max-height:780px){
+.copy{padding-top:32px;padding-bottom:36px}.sectionHead{margin-top:20px}.tile{padding:15px 5px}.prompt,.sheet{padding:16px 26px}.prompt h2{font-size:1.55rem}.flips,.list,.choices{gap:10px}.choice,.line{padding:12px}.note{font-size:1.1rem}.flip span{font-size:1.05rem}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style></head><body><header><div class="wrap head">
+<button class="brand" data-do="home" aria-label="社會技巧教室，回首頁"><svg viewBox="0 0 64 50" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round"><path fill="#3665d9" d="M10 37C-5 27 2 2 23 2c28 0 30 41-1 39L8 48Z"/><path d="M14 18v3m12-3v3m-10 5q4 5 9 0" stroke="white" stroke-width="3" fill="none"/><path fill="#ffcd4f" stroke="white" stroke-width="2" d="M54 40Q73 24 52 12C28 1 17 42 44 43l13 5Z"/><path d="M39 25v2m12-2v2m-10 5q4 4 8 0" stroke="#223451" stroke-width="2.7" fill="none"/></g></svg>社會技巧教室</button>
+<div class="group"><button id="menu" data-do="home" class="btn" aria-label="課程首頁" hidden></button><button class="btn" data-do="read" id="read"></button><button class="btn" data-do="full" id="full"></button></div></div></header>
+<div class="sr" id="status" role="status"></div><main class="wrap" id="main" tabindex="-1"></main><dialog id="modal" aria-labelledby="modalTitle"></dialog><template id="picture"><svg class="scene" viewBox="0 0 660 420" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="bush" fill="#92d5b6"><path d="M0 135Q-18 80 27 75C-9 4 75-25 90 46Q128 19 135 78Q192 57 190 135Z"/><path d="M57 115l-8-66m7 53 33-38m-36 25-31-10m86 47 40-31" stroke="#58b49e" stroke-width="5" fill="none"/></g>
+<g id="happy" fill="#432f35"><ellipse cx="-30" cy="-4" rx="5.3" ry="8"/><ellipse cx="30" cy="-4" rx="5.3" ry="8"/><path d="M-13 9Q0 13 13 9C10 37-11 37-13 9Z" stroke="#432f35" stroke-width="3.8"/><path d="M-8 20Q0 15 8 20Q0 33-8 20" fill="#ff8471"/><g fill="#ff997c" opacity=".8"><ellipse cx="45" cy="10" rx="12" ry="7"/><ellipse cx="-45" cy="10" rx="12" ry="7"/></g></g>
+<g id="shine" stroke="#ed9b34" stroke-width="2.6" fill="#ffda52"><path d="M0-17Q3-3 13 0Q3 3 0 17Q-3 3-13 0Q-3-3 0-17Z"/></g>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 126c-10-16 11-26 24-22 1-31 47-40 56-1q24-4 22 18zM440 73q-3-21 22-20c6-34 51-34 56 1q28-8 33 14z" fill="#fff" opacity=".93"/>
+<g transform="translate(553 113) rotate(5)" stroke="#578fc5" stroke-width="3"><path fill="white" d="M-34 1 70-39 21 34 7 10-6 29-9 9Z"/><path fill="#93c4ef" d="M-6 29-9 9 70-39 7 10Z"/><path stroke-dasharray="6 9" d="M-47 10C-141 60-35 88-57 45S-127 70-130 85" fill="none"/></g>
+<path d="M-46 430Q100 283 313 341Q562 250 745 266V480H-35" fill="#b8e4a4"/>
+<use href="#bush" transform="translate(529 250) scale(1.3)"/><use href="#bush" transform="translate(13 310) scale(.96)"/>
+<use href="#shine" x="82" y="201"/><use href="#shine" x="603" y="206"/><use href="#shine" x="423" y="124"/>
+<g stroke="#3b3037" stroke-width="4.8">
+<!-- 中間的同學 -->
+<g transform="translate(308 179) rotate(-5)">
+<path d="M-120 223Q-115 79-38 52L39 52Q105 61 120 218" fill="#ffbe3e"/>
+<path d="M-86 143L-81 96M82 110L86 144" fill="none"/>
+<path d="M-34 52Q-5 108 34 52" stroke="#fff0bb" stroke-width="10" fill="none"/><path d="M-22 41L-23 58Q-1 81 22 56L21 40" fill="#f4aa74"/>
+<path fill="#3d3031" d="M-77 0C-106-14-95-40-83-46C-96-72-69-85-53-82C-54-99-18-107-8-90C-4-106 28-107 32-89C56-97 79-81 75-64C101-59 98-25 82-21L75 7Z"/>
+<path d="M-69-8C-99-26-97 20-68 17C-56 76 62 75 71 16C95 18 98-21 70-10L66-38Q46-31 38-53Q21-32 0-51Q-19-25-38-43Q-42-26-64-29Z" fill="#ffc18c"/>
+<use href="#happy" transform="translate(0 5) scale(1.08)" stroke="none"/>
+<path d="M-63-63q9-10 20-6m33-9 13-3" stroke="#71504a" stroke-width="6"/>
+<path d="M-16 106l12-3 7-12 8 12 14 2-9 11 2 13-15-6-12 6 2-14z" fill="#fff7ce" stroke="#dd8926" stroke-width="3"/>
+</g>
+<!-- 左邊的同學 -->
+<g transform="translate(160 264) rotate(10)">
+<path fill="#473137" d="M-73-26C-135-35-121 41-135 46Q-85 65-71 22M67-26Q108-39 102 8Q101 28 112 32Q81 55 64 21Z"/>
+<path d="M-80-15l-10 14M77-19L86-8" stroke="#fc776a" stroke-width="12"/>
+<path d="M-93 200Q-113 93-43 58L24 51Q74 69 91 142L87 202Z" fill="#fa806a"/>
+<path d="M-57 66Q-25 110 1 74Q35 96 42 60L12 47Z" fill="#fff7e3"/>
+<path d="M-72 3C-93-53-56-92 5-86C52-85 86-53 76-5Z" fill="#4a3235"/>
+<path fill="#ffdab1" d="M-61-4C-87-22-91 16-64 19C-42 77 70 68 72 10Q85 3 70-25Q52-28 43-48L39-27Q22-28 12-47L9-26Q-22-22-42-31Q-44-10-61-4Z"/>
+<path d="M-55-43l18-10m-15 21 18-10" stroke="#ffce47" stroke-width="7"/>
+<use href="#happy" transform="translate(13 3) scale(.94)" stroke="none"/>
+<path d="M-49 127l12-27m-13 34 29 11" fill="none"/>
+<path fill="#ffdab1" d="M-82 181Q-96 159-103 121L-93 112L-72 125L-51 154Z"/>
+<path d="M-92 113q-10-1-14-12l-9-21q-2-10 7-5l8 12-5-23q1-10 8-5l7 20 1-23q5-10 10 1l-1 22 8-14q9-7 10 3l-9 30q-4 15-12 19Z" fill="#ffdab1"/>
+<path d="M-54 161l-14-38-35 8q-1 36 12 55" fill="#fa806a"/>
+</g>
+<!-- 右邊的同學 -->
+<g transform="translate(482 263) rotate(-10)">
+<path d="M-91 188Q-92 81-32 57L35 54Q94 69 99 183" fill="#598fe7"/>
+<path d="M-41 63Q-24 105 31 59L21 48-24 44Z" fill="#fff"/>
+<path d="M-77-4Q-99-21-84-52L-98-51Q-75-79-45-79Q-43-91-20-95L-20-86Q38-98 64-60Q95-50 72 4Z" fill="#333039"/>
+<path d="M-68-28Q-40-32-29-49L-28-28Q-7-29 5-49Q15-30 39-35Q47-11 57-9C84-32 93 12 62 15C43 76-63 68-72 19Q-77-3-68-28Z" fill="#ffcf99"/>
+<use href="#happy" transform="translate(-12 3) scale(.93)" stroke="none"/>
+<g fill="none" stroke="#394258" stroke-width="4"><circle cx="-41" cy="0" r="21"/><circle cx="17" cy="0" r="21"/><path d="M-20-1q8-6 16 0M38-4l20-4"/></g>
+<path d="M28-63l15 8m-28-13 3 1" stroke="#635154" stroke-width="6"/>
+<path fill="#417ada" d="M-27 100Q-80 70-48 53Q-3 87 23 57Q67 41 69 76Q29 76 2 108Z"/>
+<path d="M56 125l12 52M-1 117v23" fill="none"/>
+</g>
+<!-- 一本故事書 -->
+<path d="M216 354Q262 335 326 372Q386 337 443 353L417 443H250Z" fill="#fffdf0"/>
+<path d="M204 353L233 447L413 450L450 355Q398 365 331 385Q245 353 204 353Z" fill="#24ae9e"/>
+<path d="M331 387v52" fill="none"/>
+<path d="M278 399l7 9 12 1-8 9 2 12-11-6-10 5 2-12-9-9 12-1Z" fill="#fce36c" stroke="none"/>
+<path d="M212 408q-24-15-13-28q11-5 28 8q9 11-3 11q9 14-5 13Z" fill="#ffdab1"/>
+<path d="M436 408q27-18 14-29q-9-5-27 8q-9 10 3 12q-8 12 4 12Z" fill="#ffcf99"/>
+</g>
+<g transform="translate(169 95) rotate(-12)"><path d="M-11 31C-75 24-66-41 0-40C60-39 67 13 32 25L35 47 12 30Z" fill="#fff" stroke="#4d88bf" stroke-width="3.5"/><path fill="#ff716a" d="M-1 16C-5 12-33-4-18-18Q-9-25 0-14Q12-25 21-15Q31-3-1 16Z"/></g>
+<path d="M263 60l-7-14m30 7 3-22m15 24 8-13M25 303l-14-8m21-8-6-14M591 314l21-16m-13 32 22-2" stroke="#fff" stroke-width="7" fill="none"/>
+</g></svg></template><script>
+"use strict";
+const shapes={
+voice:'<path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/>',
+full:'<path d="M3 9V4h6m6 0h6v5M3 15v5h6m6 0h6v-5"/>',
+home:'<path d="M3 10l9-8 9 8v11h-6v-7H9v7H3Z"/>',
+reset:'<path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/>',
+play:'<path fill="currentColor" d="m6 4 13 8-13 8Z"/>',
+stop:'<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/>',
+ok:'<path d="m4 12 5 5L20 6"/>',
+book:'<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>',
+close:'<path d="m6 6 12 12M18 6 6 18"/>'
+};
+function icon(k){return '<svg aria-hidden="true" class="ico" viewBox="0 0 24 24">'+shapes[k]+'</svg>'}
+const marks=[
+'<g transform="rotate(-15 40 40)"><path fill="#619ef8" d="m44 50 6-6 20 19q3 8-6 8Z"/><circle fill="#8ac4ff" cx="33" cy="33" r="25"/><circle fill="#f7fcff" cx="33" cy="33" r="18"/><path fill="#ff8381" d="M33 43Q16 30 25 26q4-2 8 3 5-6 9-2 6 6-9 16Z" stroke="#d75059" stroke-width="2"/></g><path d="M61 8v11m-5-6h11" stroke="#ed932e"/>',
+'<g transform="rotate(-9 40 40)"><circle fill="#ffcf5e" cx="27" cy="37" r="22"/><circle fill="#ff9683" cx="54" cy="44" r="20"/><path d="M16 32v4m15-4v4m-11 4q4 6 8 0m19 1v3m13-3v3m-10 4q4 5 7 0" fill="none"/><path d="M52 20l-2-9m9 12 6-9" stroke="#ec7753"/></g>',
+'<g transform="rotate(-12 40 40)"><path fill="#54c7ae" d="M9 22h17c-8-17 20-17 13 0h16v15c17-8 17 20 0 12v15H39c8-17-21-17-13 0H9V48c16 7 16-19 0-12Z"/><path d="M18 28h9" stroke="white"/><path fill="#ffd25e" d="M57 19q7 0 9-10 1 10 9 10-8 2-9 10-1-8-9-10Z"/></g>',
+'<path fill="#ab98f4" d="M35 29h25q13 0 13 13v9q0 12-13 12l-1 9-13-9H35q-11 0-11-12V40q0-11 11-11Z"/><path fill="#fff" d="M19 11h25q13 0 13 13v13q0 12-13 12H30L16 59V49Q6 48 6 36V24Q6 11 19 11Z"/><path stroke="#578bdb" stroke-width="6" d="m21 30 7 7 14-15" fill="none"/>',
+'<path d="M12 38h56v24q0 5-6 5H18q-6 0-6-5Z" fill="#f99453"/><path d="M10 39V27q0-10 10-10h40q10 0 10 10v12Z" fill="#ffc442"/><path d="M22 18v48m36-48v48" stroke="#99532b"/><path d="M10 39h60" /><rect x="32" y="33" width="16" height="18" rx="4" fill="#ffe77b"/><path d="M40 40v4M7 14V5M2 10h10m53 1V3m-4 4h8" />'
+];
+function drawing(i){return '<svg class="mini" aria-hidden="true" viewBox="0 0 80 80" fill="none" stroke="#303854" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">'+marks[i]+'</svg>'}
+const types = ["興趣", "才藝", "目標", "性別"];
+const match = [
+  {prompt:"幾個同學都喜歡看恐龍百科，下課常聚在一起分享新發現。", answer:0, why:"大家因為喜歡同一件事而聚在一起。"},
+  {prompt:"幾個會打鼓的同學常一起練鼓，也互相提醒節奏。", answer:1, why:"他們因為共同的才藝和練習聚在一起。"},
+  {prompt:"為了辦好班上的義賣會，同學們分工畫海報、整理物品。", answer:2, why:"大家分工是為了完成同一個目標。"},
+  {prompt:"小安說：「我剛轉學時，常找和我性別相同的同學聊天。」小安當時先看的是哪個共同點？", answer:3, why:"情境中的共同點是相同性別。任何性別的同學都可以交朋友。"}
+];
+const judgments = [
+  {prompt:"我可以跟一群朋友打球，也可以跟另一群朋友畫畫。", answer:0, why:"一個人可以同時參與好幾個人際圈。"},
+  {prompt:"我們已經是一群朋友了，有人想加入時，故意不理他也沒關係。", answer:1, why:"可以先回應對方。如果這一輪已經開始，也可以說清楚，問他下一輪要不要一起玩。"},
+  {prompt:"為了留在朋友群裡，我一定要答應每一個要求。", answer:1, why:"遇到讓你不舒服的要求，你可以拒絕，也可以找信任的大人幫忙。"},
+  {prompt:"朋友可以有不同意見，也可以一起商量怎麼做。", answer:0, why:"可以先聽彼此的想法，再輪流選，或找大家都願意試的方法。"},
+  {prompt:"只要性別不同，就不能一起玩同一個遊戲。", answer:1, why:"大家可以依興趣與意願選擇活動，任何性別都能一起玩。"},
+  {prompt:"朋友遇到困難時，我可以先問他想不想要幫忙。", answer:0, why:"先問一聲，可以讓對方選擇自己試試看，或接受你的幫忙。"}
+];
+const concepts = [
+  [{label:"歸屬", text:"有人願意和我一起做事，我覺得自己是團體的一分子。"},
+   {label:"安全", text:"遇到困難時，我知道有人願意聽我說，也願意幫忙。"},
+   {label:"力量", text:"大家分工合作，一起完成自己做比較難的事。"}],
+  [{label:"封閉", text:"總是只和熟悉的人相處，少了認識其他同學的機會。"},
+   {label:"排外", text:"有人想參加時，團體故意取笑、冷落或排斥他。"},
+   {label:"強制", text:"有人用「你不答應就不能加入」逼朋友做他不願意的事。"}]
+];
+const $=id=>document.getElementById(id);
+const lessons=['人際超雷達','認識人際圈','情境配對','觀念判斷','人際圈寶盒'];
+const colors=[['#e9f3ff','#cee3fc'],['#ffefea','#f8d9d2'],['#e4f8f1','#c3e9dc'],['#f0ecff','#ddd6fa'],['#fff5d9','#f4e3af']];
+const scriptCards=[
+['想加入遊戲','你看見同學在玩桌遊，想一起玩。','我也想玩。下一輪可以跟你們一起玩嗎？','好啊，這一輪結束我就叫你。'],
+['邀請新同學','一位新同學站在旁邊看你們玩球。','我們正要分隊，你想一起玩嗎？','我想先看一下，等一下再加入，謝謝。'],
+['拒絕不舒服的要求','朋友說：「不跟我一起笑他，我就不跟你好。」','我不想笑他。這樣會讓他難過。','好，我不勉強你。我們去做別的事吧。'],
+['一起商量','你想畫畫，朋友想打球。','我今天想畫畫。你想打球，我們怎麼安排呢？','今天各自玩，明天再一起畫畫，好嗎？']
+];
+const recap=[['人際圈能帶來哪些好處？','歸屬、安全、力量。'],['在人際圈裡要留意哪些行為？','封閉、排外、強制。'],['人際圈常因哪些共同點形成？','興趣、才藝、目標、性別。每個人都能自由選擇朋友。']];
+const fresh=()=>({stage:-1,done:[false,false,false,false,false],side:0,opened:[],quiz:[{i:0,a:[]},{i:0,a:[]}],role:0,show:false,reverse:false});
+let s=fresh(),speaking=false,serial=0;
+const paint=i=>'style="--color:'+colors[i][0]+';--edge:'+colors[i][1]+'"';
+const button=(action,txt,kind='',rest='')=>'<button class="btn '+kind+'" data-do="'+action+'" '+rest+'>'+txt+'</button>';
+const progress=(n,total)=>'<div class="progress"><span>'+n+' / '+total+'</span><div class="track"><i style="width:'+100*n/total+'%"></i></div></div>';
+const details=(list)=>'<div class="list">'+list.map(([title,text])=>'<details class="line"><summary>'+title+'</summary><p>'+text+'</p></details>').join('')+'</div>';
+const pane=(top,title,body)=>'<div class="board"><div class="prompt"><strong>'+top+'</strong><h2>'+title+'</h2></div><div class="sheet">'+body+'</div></div>';
+const actions=(left,right)=>'<div class="actions">'+left+'<div class="group">'+right+'</div></div>';
+const next=()=>button('next',s.stage===4?'完成練習':'下一個活動','primary');
+const prev=()=>button('back',s.stage?'上一個活動':'回首頁');
+function home(){
+const count=s.done.filter(Boolean).length;
+return '<div class="hero"><div class="copy"><div class="tag">'+icon('book')+'第 6 課</div><h1>我的<span>人際圈</span></h1><p>下課時，你喜歡和誰一起做什麼？</p>'+button('start',icon('play')+(count===5?'學習回顧':count?'繼續上課':'開始上課'),'primary')+'</div>'+$('picture').innerHTML+'</div><div class="sectionHead"><h2>課程活動</h2>'+progress(count,5)+'</div><div class="tiles">'+lessons.map((name,i)=>'<button class="tile" data-do="go" data-i="'+i+'" '+paint(i)+'>'+(s.done[i]?'<span class="done" aria-label="已完成">'+icon('ok')+'</span>':'')+drawing(i)+name+'</button>').join('')+'</div>';
+}
+function radar(){
+return pane('暖身討論','同學笑著說：「你好慢喔！」他是在開玩笑，還是在捉弄人？','<p class="hint">先說說你的想法，再點開下方的提示。</p>'+details([
+['我可以觀察哪些線索？','看看他的表情、姿勢和你們的距離，再聽聽他的聲音。只看笑容，還不能確定他的意思。'],
+['什麼會影響我的判斷？','想一想，我以前有過類似的經驗嗎？我原本怎麼看他？我跟他的關係如何？這些都會影響我的想法。'],
+['我聽了不舒服，可以怎麼說？','「你剛才是什麼意思？我聽了不太舒服，請你不要再這樣說。」如果對方一直不停，可以請老師幫忙。']
+])+'<p class="note"><b>換你說說看</b>　你下課時常和朋友做什麼？只說活動就可以。</p>')+actions(prev(),next());
+}
+function conceptsPage(){
+return pane('常在一起的朋友','常一起玩、聊天或合作的人，慢慢形成了關係緊密的團體，這就是人際圈。','<p class="hint">形成人際圈是很自然的事。點選下方的詞語，看看它的意思。</p><div class="tabs">'+['人際圈的好處','要留意的行為'].map((t,i)=>button('tab',t,'','data-i="'+i+'" aria-pressed="'+(s.side===i)+'"')).join('')+'</div><div class="flips">'+concepts[s.side].map((c,i)=>{
+let k=s.side*3+i,open=s.opened.includes(k);
+return '<button class="flip" data-do="flip" data-i="'+k+'" aria-expanded="'+open+'">'+c.label+'<span>'+(open?c.text:'點開看看')+'</span></button>'}).join('')+'</div><p class="note">'+(s.side?'如果有人說：「你一定要聽我的，不然就不能跟我們玩。」你會怎麼回應？':'有人幫你留了位子，還說：「我們在等你耶！」你心裡有什麼感覺？')+'</p>')+actions(prev(),s.side?next():button('tab','看看要留意的行為','primary','data-i="1"'));
+}
+function quiz(){
+let k=s.stage-2,q=s.quiz[k],items=k?judgments:match,choices=k?['有道理','需要調整']:types;
+if(q.i===items.length){
+let missed=items.filter((v,i)=>q.a[i]!==v.answer);
+return pane('完成 '+items.length+' 題','第一次答對 '+(items.length-missed.length)+' 題',missed.length?'<p class="hint">點開題目，看看剛才漏掉了哪些線索。</p>'+details(missed.map(v=>[v.prompt,'參考答案是「'+choices[v.answer]+'」。'+v.why])):'<p class="lead">每一題都答對了！</p><p class="note">'+(k?'選一句你認同的話，舉一個生活中的例子。':'同一群人可能有好幾個共同點。你還想到哪些例子？')+'</p>')+actions(button('redo',icon('reset')+'再練一次'),next());
+}
+let item=items[q.i],pick=q.a[q.i],answered=pick!==undefined,right=pick===item.answer;
+return pane('第 '+(q.i+1)+' 題，共 '+items.length+' 題',item.prompt,'<p class="hint">'+(k?'這個想法有助於朋友相處嗎？':'哪一個共同點最符合這個情境？')+'</p><div class="choices">'+choices.map((t,i)=>'<button data-do="pick" data-i="'+i+'" class="choice '+(answered?i===item.answer?'right':pick===i?'wrong':'':'')+'" '+(answered?'disabled':'')+'><span class="letter">'+(answered&&i===item.answer?icon('ok'):String.fromCharCode(65+i))+'</span>'+t+'</button>').join('')+'</div>'+(answered?'<div class="note '+(right?'good':'again')+'" tabindex="-1" id="feedback"><b>'+(right?'答對了！':'你選了「'+choices[pick]+'」。參考答案是「'+choices[item.answer]+'」。')+'</b> '+item.why+'</div>':''))+actions(q.i?button('previous','上一題'):prev(),button('advance',q.i===items.length-1?'看練習結果':'下一題','primary',answered?'':'disabled'));
+}
+function role(){
+const [topic,story,line1,line2]=scriptCards[s.role];
+return pane('兩人一組，練習說說看',story,'<div class="tabs" style="margin-top:0">'+scriptCards.map((d,i)=>button('role',d[0],'','data-i="'+i+'" aria-pressed="'+(i===s.role)+'"')).join('')+'</div><div class="note">先想一想，如果是你，你會怎麼說？</div>'+(s.show?'<div class="list"><p class="line"><b>'+(s.reverse?'乙':'甲')+'同學</b>　「'+line1+'」</p><p class="line"><b>'+(s.reverse?'甲':'乙')+'同學</b>　「'+line2+'」</p></div>':'')+'<div class="tabs">'+button('show',s.show?'收起對話':'看對話範例')+(s.show?button('swap','交換角色'):'')+'</div>')+actions(prev(),next());
+}
+function review(){
+return pane('課堂回顧','先說一說，再點開看看答案。',details(recap)+'<div class="note"><b>帶回教室的一句話</b><br>下次看到有人想加入，我可以說：「＿＿＿＿。」</div><div class="list">'+s.quiz.map((q,i)=>'<p>'+lessons[i+2]+'　'+(s.done[i+2]?'答對 '+q.a.filter((v,j)=>v===(i?judgments:match)[j].answer).length+'／'+q.a.length+' 題':'尚未完成')+'</p>').join('')+'</div>')+actions(button('home','回首頁'),s.done.every(Boolean)?button('reset','重新上課','primary'):button('start','繼續未完成的活動','primary'));
+}
+function render(focus='',stay=false){
+stop();$('status').textContent='';
+let i=s.stage;
+$('menu').hidden=i<0;
+$('main').innerHTML=(i<0?home():'<section class="lesson" '+paint(i===5?4:i)+'><div class="lessonbar"><div class="group">'+drawing(i===5?4:i)+'<h1>'+(lessons[i]||'學習回顧')+'</h1></div>'+progress(s.done.filter(Boolean).length,5)+'</div>'+[radar,conceptsPage,quiz,quiz,role,review][i]()+'</section>')+'<div class="foot"><button class="quiet" data-do="guide">'+icon('book')+'教師提示</button><button class="quiet" data-do="reset">'+icon('reset')+'重新開始</button></div>';
+if(!stay)window.scrollTo(0,0);
+const target=focus?document.querySelector(focus):$('main');
+if(target){target.focus({preventScroll:true});if(focus==='#feedback')document.querySelector('.actions').scrollIntoView({block:'nearest'})}
+}
+function change(i){s.stage=i;render()}
+function stop(){serial++;if(speaking)window.speechSynthesis?.cancel();speaking=false;$('read').innerHTML=icon('voice')+'報讀'}
+function read(){
+if(speaking)return stop();
+if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){$('status').textContent='這個瀏覽器無法報讀，請改用 Chrome 或 Edge。';return}
+let area=document.querySelector('.board')||$('main'),lines=area.cloneNode(true);
+lines.querySelectorAll('details:not([open]) p,.letter,svg,.foot,.primary,.sectionHead').forEach(t=>t.remove());
+const txt=Array.from(lines.querySelectorAll('h1,h2,strong,p,summary,button,div.note')).filter(t=>!t.parentElement.closest('div.note')).map(t=>t.textContent.trim()).join('。').replace(/[。！？]。/g,m=>m[0]);
+let u=new SpeechSynthesisUtterance(txt);u.lang='zh-TW';u.rate=.92;
+let voice=speechSynthesis.getVoices().find(v=>/zh[-_]TW/i.test(v.lang));if(voice)u.voice=voice;
+let n=++serial;u.onend=()=>{if(n===serial)stop()};u.onerror=()=>{if(n===serial){stop();$('status').textContent='無法報讀，請確認裝置已安裝中文語音。'}};
+speaking=true;$('read').innerHTML=icon('stop')+'停止';speechSynthesis.speak(u);
+}
+function screenLabel(){let label=document.fullscreenElement?'退出全螢幕':'全螢幕';$('full').innerHTML=icon('full')+'<span>'+label+'</span>';$('full').setAttribute('aria-label',label)}
+function popup(reset){
+stop();$('modal').innerHTML='<div class="lessonbar"><h2 id="modalTitle">'+(reset?'重新開始課程？':'教師提示')+'</h2>'+button('close',icon('close'),'','aria-label="關閉"')+'</div>'+(reset?'<p>這次的作答和活動進度將會清除。</p>'+actions(button('close','取消'),button('confirm','清除並重來','primary')):'<p>從首頁點選活動即可跳站。帶領學生討論時，可用化名，也可以只說活動，不必點名同學。</p><p><b>先觀察，再確認</b>　讓學生比較同一句話用不同語氣說出來，聽起來有何不同。</p><p><b>分辨行為</b>　請學生說說「這一輪已經開始」和「我們永遠不讓你玩」有什麼不同。</p><p><b>交換角色</b>　在人際圈寶盒選一個情境，先口頭試說，再打開示範對話。</p><p>作答只保留在這次開啟的頁面。重新整理或關閉頁面後會清除。</p><p class="hint">課程改編自楊俐容、張黛眉、張嘉紋、黃春偉《超人氣養成班》上冊第 6 課，耕心文教出版。情境為教學改寫。</p>'+button('close','回到課程','primary'));
+$('modal').showModal()
+}
+document.addEventListener('click',async e=>{
+let b=e.target.closest('button[data-do]');if(!b||b.disabled)return;
+let a=b.dataset.do,i=Number(b.dataset.i),q=s.quiz[s.stage-2],sel='[data-do="'+a+'"][data-i="'+i+'"]';
+switch(a){
+case 'home':change(-1);break;
+case 'go':change(i);break;
+case 'start':change(s.done.every(Boolean)?5:s.done.indexOf(false));break;
+case 'next':s.done[s.stage]=true;change(s.stage+1);break;
+case 'back':change(s.stage-1);break;
+case 'tab':s.side=i;render('.tabs '+sel,true);break;
+case 'flip':s.opened=s.opened.includes(i)?s.opened.filter(j=>j!==i):s.opened.concat(i);render(sel,true);break;
+case 'pick':if(q.a[q.i]===undefined){q.a[q.i]=i;render('#feedback',true)}break;
+case 'advance':if(q.a[q.i]!==undefined){q.i++;if(q.i===(s.stage===2?match:judgments).length)s.done[s.stage]=true;render()}break;
+case 'previous':if(q.i>0)q.i--;render();break;
+case 'redo':s.quiz[s.stage-2]={i:0,a:[]};s.done[s.stage]=false;render();break;
+case 'role':s.role=i;s.show=s.reverse=false;render(sel,true);break;
+case 'swap':s.reverse=!s.reverse;render('[data-do="swap"]',true);break;
+case 'show':s.show=!s.show;render('[data-do="show"]',true);if(s.show)document.querySelector('.list').scrollIntoView({block:'nearest'});break;
+case 'guide':popup(false);break;
+case 'reset':popup(true);break;
+case 'close':$('modal').close();break;
+case 'confirm':$('modal').close();s=fresh();render();break;
+case 'read':read();break;
+case 'full':try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('status').textContent='此視窗無法切換全螢幕，請用瀏覽器開啟網頁。'}break;
+}
+});
+document.addEventListener('fullscreenchange',screenLabel);window.addEventListener('pagehide',stop);
+$('menu').innerHTML=icon('home')+'<span>首頁</span>';screenLabel();render();
+</script></body></html>
